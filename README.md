@@ -29,6 +29,7 @@ git push -u origin main
 | [0027-remove-element](https://github.com/dvyynsh/DSA/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/dvyynsh/DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dvyynsh/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/dvyynsh/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/dvyynsh/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/dvyynsh/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/dvyynsh/DSA/tree/master/0219-contains-duplicate-ii) |
@@ -67,6 +68,7 @@ git push -u origin main
 | [0088-merge-sorted-array](https://github.com/dvyynsh/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/dvyynsh/DSA/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dvyynsh/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/dvyynsh/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/dvyynsh/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/dvyynsh/DSA/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/dvyynsh/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -136,6 +138,7 @@ git push -u origin main
 | ------- |
 | [0002-add-two-numbers](https://github.com/dvyynsh/DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/dvyynsh/DSA/tree/master/0007-reverse-integer) |
+| [0189-rotate-array](https://github.com/dvyynsh/DSA/tree/master/0189-rotate-array) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/dvyynsh/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2409-count-days-spent-together](https://github.com/dvyynsh/DSA/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/dvyynsh/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
